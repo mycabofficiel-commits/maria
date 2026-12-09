@@ -42,3 +42,4 @@
 | 2026-11-12 23:52 | v1.2.33 | 706eb74 | fix: apercu Expo a hauteur fixe (telephone entier) + zoom defaut 66% pour voir toute l'app |
 | 2026-11-13 00:02 | v1.2.34 | 117235d | fix: masque l'Editeur Visuel pour les projets Expo (RN != DOM HTML, non editable visuellement; edition via chat) |
 | 2026-12-09 09:21 | v1.2.35 | 340da7a | fix: projects.language varchar(8)->64 — creation de projet multi-langues echouait (value too long) |
+| 2026-12-09 09:49 | v1.2.36 | ef551c7 | feat: option Dashboard a la creation (genere un espace admin: comptes, stats, utilisateurs, graphiques - front-end/stockage local) |

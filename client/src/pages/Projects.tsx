@@ -113,6 +113,8 @@ const EXTRA_OPTIONS: { id: string; icon: string; labelKey: TranslationKey; descK
     directive: "Ajoute des pages/sections légales (mentions légales, politique de confidentialité, CGV) accessibles depuis le footer." },
   { id: "loader",       icon: "⏳", labelKey: "proj_opt_loader",       descKey: "proj_optd_loader", def: false,
     directive: "Ajoute un écran de chargement animé (preloader) au démarrage de la page, qui disparaît une fois le contenu prêt." },
+  { id: "dashboard",    icon: "📊", labelKey: "proj_opt_dashboard",    descKey: "proj_optd_dashboard", def: false,
+    directive: "Ajoute un TABLEAU DE BORD D'ADMINISTRATION complet, accessible via une page/section « Admin » protégée par une connexion administrateur (compte admin par défaut pour la démo : affiche les identifiants sur l'écran de connexion, vérifie-les et mémorise la session en stockage local — localStorage pour un site web, AsyncStorage pour une app Expo). Le dashboard DOIT inclure : (1) une navigation latérale entre les sections : Vue d'ensemble, Utilisateurs, Statistiques, Paramètres ; (2) une GESTION DES COMPTES UTILISATEURS — formulaire de création (nom, email, rôle), liste avec recherche, et suppression, le tout persisté en stockage local avec quelques comptes de démo réalistes au départ ; (3) des cartes de statistiques (nombre total d'utilisateurs, utilisateurs actifs, nouveaux ce mois, etc.) ; (4) au moins un GRAPHIQUE (barres ou courbe) dessiné en CSS/SVG ou <canvas>, SANS librairie externe ; (5) un tableau des utilisateurs. Design moderne, responsive et cohérent avec le reste du projet. AUCUNE dépendance externe ni backend : tout est front-end + stockage local." },
 ];
 
 const CATEGORY_COLORS: Record<string, string> = {

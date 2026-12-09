@@ -524,6 +524,7 @@ export const translations = {
     proj_opt_maps: "Google Maps", proj_optd_maps: "Carte + adresse",
     proj_opt_legal: "Pages légales", proj_optd_legal: "Mentions, CGV, confidentialité",
     proj_opt_loader: "Écran de chargement", proj_optd_loader: "Preloader animé",
+    proj_opt_dashboard: "Tableau de bord admin", proj_optd_dashboard: "Espace admin : comptes, stats, utilisateurs",
 
     /* ── Onboarding ── */
     onb_welcome_toast: "Bienvenue sur Mar-ia !",
@@ -1623,6 +1624,7 @@ export const translations = {
     proj_opt_maps: "Google Maps", proj_optd_maps: "Map + address",
     proj_opt_legal: "Legal pages", proj_optd_legal: "Legal notice, ToS, privacy",
     proj_opt_loader: "Loading screen", proj_optd_loader: "Animated preloader",
+    proj_opt_dashboard: "Admin dashboard", proj_optd_dashboard: "Admin area: accounts, stats, users",
 
     /* ── Onboarding ── */
     onb_welcome_toast: "Welcome to Mar-ia!",
@@ -2722,6 +2724,7 @@ export const translations = {
     proj_opt_maps: "Google Maps", proj_optd_maps: "Mapa + dirección",
     proj_opt_legal: "Páginas legales", proj_optd_legal: "Aviso legal, CGV, privacidad",
     proj_opt_loader: "Pantalla de carga", proj_optd_loader: "Preloader animado",
+    proj_opt_dashboard: "Panel de administración", proj_optd_dashboard: "Admin: cuentas, estadísticas, usuarios",
 
     /* ── Onboarding ── */
     onb_welcome_toast: "¡Bienvenido a Mar-ia!",
