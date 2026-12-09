@@ -129,6 +129,12 @@ async function ensureSchema() {
       )
     `);
 
+    // Élargit projects.language : les projets multi-langues stockent une liste
+    // "en,fr,es,de,it,pt" (17+ car.) qui débordait varchar(8) → INSERT échouait.
+    await db.execute(sql`
+      ALTER TABLE "projects" ALTER COLUMN "language" TYPE varchar(64)
+    `);
+
     console.log("[DB] Schema patch OK");
   } catch (err) {
     console.warn("[DB] ensureSchema warning:", err);

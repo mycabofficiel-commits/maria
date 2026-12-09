@@ -79,7 +79,7 @@ export const projects = pgTable("projects", {
   description: text("description"),
   siteType: varchar("siteType", { length: 64 }),
   style: varchar("style", { length: 64 }),
-  language: varchar("language", { length: 8 }).default("fr"),
+  language: varchar("language", { length: 64 }).default("fr"),
   colorPalette: varchar("colorPalette", { length: 64 }),
   framework: frameworkEnum("framework").default("html").notNull(),
   status: projectStatusEnum("status").default("draft").notNull(),
